@@ -1,0 +1,2 @@
+# rick
+Bot d discord 
